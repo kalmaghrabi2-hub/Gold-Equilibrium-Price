@@ -35,6 +35,8 @@ jobs:
       - name: Collect institutional point-in-time inputs
         run: python gold/src/collect_institutional_inputs.py
       - name: Research cyclical fair-value candidates
+        continue-on-error: true
+        timeout-minutes: 2
         run: python gold/src/research_cyclical_model.py
       - name: Research WGC physical price-effect calibration
         run: python gold/src/calibrate_gold_fundamentals.py
