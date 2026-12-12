@@ -1,18 +1,53 @@
 {
-  "generated_at_utc": "2026-12-11T10:56:49.820133+00:00",
-  "status": "PARTIAL",
+  "generated_at_utc": "2026-12-12T11:14:24.820382+00:00",
+  "status": "PASS",
   "purpose": "institutional research inputs; not authorized to change published equilibrium/reference price",
   "point_in_time_policy": {
     "forecast_use": "only observations available before forecast week may be used",
     "retroactive_revision_policy": "do not treat later revisions as historically known",
     "archive_policy": "daily committed snapshots establish forward point-in-time evidence from activation date"
   },
-  "observations": {},
-  "errors": {
-    "real_yield_10y": "The read operation timed out",
-    "broad_usd": "The read operation timed out",
-    "vix": "The read operation timed out",
-    "breakeven_10y": "The read operation timed out",
-    "nominal_10y": "The read operation timed out"
-  }
+  "observations": {
+    "real_yield_10y": {
+      "id": "DFII10",
+      "source": "Federal Reserve/FRED",
+      "role": "real yield / monetary opportunity cost",
+      "observation_date": "2026-12-10",
+      "value": 2.8,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-14"
+    },
+    "broad_usd": {
+      "id": "DTWEXBGS",
+      "source": "Federal Reserve/FRED",
+      "role": "broad USD valuation channel",
+      "observation_date": "2026-12-04",
+      "value": 124.5892,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-14"
+    },
+    "vix": {
+      "id": "VIXCLS",
+      "source": "CBOE via FRED",
+      "role": "risk regime",
+      "observation_date": "2026-12-10",
+      "value": 26.23,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-14"
+    },
+    "breakeven_10y": {
+      "id": "T10YIE",
+      "source": "FRED",
+      "role": "inflation expectations",
+      "observation_date": "2026-12-11",
+      "value": 2.09,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-14"
+    },
+    "nominal_10y": {
+      "id": "DGS10",
+      "source": "Federal Reserve/FRED",
+      "role": "nominal rate control",
+      "observation_date": "2026-12-10",
+      "value": 4.93,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-14"
+    }
+  },
+  "errors": {}
 }
