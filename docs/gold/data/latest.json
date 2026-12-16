@@ -1,10 +1,10 @@
 {
-  "as_of_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T15:29:49.067797+00:00",
+  "as_of_date": "2026-12-16",
+  "generated_at_utc": "2026-12-16T09:31:28.750437+00:00",
   "model_version": "gold-benchmark-aware-v3.2-no-clipping",
   "market": {
-    "usd_oz": 3695.340088,
-    "as_of": "2026-12-15T15:28:33.000Z",
+    "usd_oz": 3655.199951,
+    "as_of": "2026-12-16T09:30:05.000Z",
     "freshness_status": "fresh",
     "provider": "XAUS",
     "source": "https://xaus.com/api/v1/spot"
@@ -12,27 +12,27 @@
   "macro": {
     "DX-Y.NYB": {
       "series": "DX-Y.NYB",
-      "date": "2026-12-15",
-      "value": 105.93900299072266,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1795534189&period2=1797348589&interval=1d&events=history"
+      "date": "2026-12-16",
+      "value": 106.28299713134766,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1795599088&period2=1797413488&interval=1d&events=history"
     },
     "^TNX": {
       "series": "^TNX",
-      "date": "2026-12-15",
-      "value": 4.85099983215332,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1795534189&period2=1797348589&interval=1d&events=history"
+      "date": "2026-12-14",
+      "value": 4.859000205993652,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1795599088&period2=1797413488&interval=1d&events=history"
     },
     "^VIX": {
       "series": "^VIX",
-      "date": "2026-12-15",
-      "value": 25.389999389648438,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1795534189&period2=1797348589&interval=1d&events=history"
+      "date": "2026-12-16",
+      "value": 24.239999771118164,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1795599088&period2=1797413488&interval=1d&events=history"
     },
     "TIP": {
       "series": "TIP",
-      "date": "2026-12-15",
-      "value": 105.0199966430664,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TIP?period1=1795534189&period2=1797348589&interval=1d&events=history"
+      "date": "2026-12-14",
+      "value": 105.1500015258789,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TIP?period1=1795599089&period2=1797413489&interval=1d&events=history"
     }
   },
   "fundamentals": {
@@ -54,7 +54,7 @@
     "quarter": "2026-Q2"
   },
   "calibration": {
-    "generated_at_utc": "2026-12-15T15:29:46.897218+00:00",
+    "generated_at_utc": "2026-12-16T09:31:27.482983+00:00",
     "model": "gold-weekly-benchmark-aware-ridge-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -170,7 +170,7 @@
       "equilibrium_claim_rule": "Near-term forecast cannot by itself validate structural equilibrium; every structural/physical overlay needs separate OOS validation."
     },
     "strict_validation": {
-      "generated_at_utc": "2026-12-15T15:29:48.978181+00:00",
+      "generated_at_utc": "2026-12-16T09:31:28.696873+00:00",
       "checks": {
         "nonzero_model_weight": false,
         "min_mse_skill": false,
@@ -257,7 +257,7 @@
     }
   },
   "fundamentals_calibration": {
-    "generated_at_utc": "2026-12-15T15:29:26.964794+00:00",
+    "generated_at_utc": "2026-12-16T09:31:15.547959+00:00",
     "model": "wgc-quarterly-physical-overlay-ridge-v2-research",
     "frequency": "quarterly",
     "publication_status": "RESEARCH_ONLY",
@@ -377,7 +377,7 @@
     "promotion_blocker": "INSUFFICIENT_EXACT_POINT_IN_TIME_DATA: only 6 exact usable WGC quarters; at least 13 are required before training. No interpolation or imputation is allowed. Historical release/vintage mapping is also incomplete.",
     "sources": {
       "fundamentals": "World Gold Council public Gold Demand Trends quarterly report section tables",
-      "gold_price": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1451606400&period2=1797434966&interval=1wk&events=history&includeAdjustedClose=true"
+      "gold_price": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1451606400&period2=1797499875&interval=1wk&events=history&includeAdjustedClose=true"
     },
     "rules": {
       "publication_lag": "features from q may predict q+1 only after verified original release date",
@@ -412,7 +412,7 @@
     "fundamental_p_star_usd_oz": 3743.7,
     "raw_combined_p_star_usd_oz": 3743.7,
     "applied_combined_p_star_usd_oz": 3743.7,
-    "market_vs_pstar_pct": -1.29,
+    "market_vs_pstar_pct": -2.36,
     "guardrail_active": false,
     "status": "REFERENCE_ONLY",
     "confidence": "LOW",
