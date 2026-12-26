@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T01:27:22.826790+00:00",
+  "generated_at_utc": "2026-12-26T01:20:59.584396+00:00",
   "status": "PASS",
   "purpose": "institutional research inputs; not authorized to change published equilibrium/reference price",
   "point_in_time_policy": {
@@ -14,7 +14,7 @@
       "role": "real yield / monetary opportunity cost",
       "observation_date": "2026-12-22",
       "value": 2.86,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-28"
     },
     "broad_usd": {
       "id": "DTWEXBGS",
@@ -22,7 +22,7 @@
       "role": "broad USD valuation channel",
       "observation_date": "2026-12-18",
       "value": 125.8799,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-28"
     },
     "vix": {
       "id": "VIXCLS",
@@ -30,7 +30,7 @@
       "role": "risk regime",
       "observation_date": "2026-12-23",
       "value": 15.68,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-28"
     },
     "breakeven_10y": {
       "id": "T10YIE",
@@ -38,7 +38,7 @@
       "role": "inflation expectations",
       "observation_date": "2026-12-24",
       "value": 2.17,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-28"
     },
     "nominal_10y": {
       "id": "DGS10",
@@ -46,7 +46,7 @@
       "role": "nominal rate control",
       "observation_date": "2026-12-22",
       "value": 5.02,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-28"
     }
   },
   "errors": {}

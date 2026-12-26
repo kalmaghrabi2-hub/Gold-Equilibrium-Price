@@ -1,10 +1,10 @@
 {
-  "as_of_date": "2026-12-25",
-  "generated_at_utc": "2026-12-25T01:28:04.496787+00:00",
+  "as_of_date": "2026-12-26",
+  "generated_at_utc": "2026-12-26T01:21:59.010426+00:00",
   "model_version": "gold-benchmark-aware-v3.2-no-clipping",
   "market": {
     "usd_oz": 3636.98999,
-    "as_of": "2026-12-25T01:27:41.000Z",
+    "as_of": "2026-12-26T01:21:44.599Z",
     "freshness_status": "fresh",
     "provider": "XAUS",
     "source": "https://xaus.com/api/v1/spot"
@@ -13,26 +13,26 @@
     "DX-Y.NYB": {
       "series": "DX-Y.NYB",
       "date": "2026-12-24",
-      "value": 106.06400299072266,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1796347684&period2=1798162084&interval=1d&events=history"
+      "value": 106.05999755859375,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1796433719&period2=1798248119&interval=1d&events=history"
     },
     "^TNX": {
       "series": "^TNX",
       "date": "2026-12-24",
       "value": 5.0279998779296875,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796347684&period2=1798162084&interval=1d&events=history"
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796433719&period2=1798248119&interval=1d&events=history"
     },
     "^VIX": {
       "series": "^VIX",
       "date": "2026-12-24",
       "value": 14.819999694824219,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1796347684&period2=1798162084&interval=1d&events=history"
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1796433719&period2=1798248119&interval=1d&events=history"
     },
     "TIP": {
       "series": "TIP",
-      "date": "2026-12-23",
-      "value": 104.23999786376953,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TIP?period1=1796347684&period2=1798162084&interval=1d&events=history"
+      "date": "2026-12-24",
+      "value": 104.12000274658203,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TIP?period1=1796433719&period2=1798248119&interval=1d&events=history"
     }
   },
   "fundamentals": {
@@ -54,7 +54,7 @@
     "quarter": "2026-Q2"
   },
   "calibration": {
-    "generated_at_utc": "2026-12-25T01:28:02.997483+00:00",
+    "generated_at_utc": "2026-12-26T01:21:57.060233+00:00",
     "model": "gold-weekly-benchmark-aware-ridge-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -170,7 +170,7 @@
       "equilibrium_claim_rule": "Near-term forecast cannot by itself validate structural equilibrium; every structural/physical overlay needs separate OOS validation."
     },
     "strict_validation": {
-      "generated_at_utc": "2026-12-25T01:28:04.443030+00:00",
+      "generated_at_utc": "2026-12-26T01:21:58.937697+00:00",
       "checks": {
         "nonzero_model_weight": false,
         "min_mse_skill": false,
@@ -257,7 +257,7 @@
     }
   },
   "fundamentals_calibration": {
-    "generated_at_utc": "2026-12-25T01:27:44.591437+00:00",
+    "generated_at_utc": "2026-12-26T01:21:32.822131+00:00",
     "model": "wgc-quarterly-physical-overlay-ridge-v2-research",
     "frequency": "quarterly",
     "publication_status": "RESEARCH_ONLY",
@@ -377,7 +377,7 @@
     "promotion_blocker": "INSUFFICIENT_EXACT_POINT_IN_TIME_DATA: only 6 exact usable WGC quarters; at least 13 are required before training. No interpolation or imputation is allowed. Historical release/vintage mapping is also incomplete.",
     "sources": {
       "fundamentals": "World Gold Council public Gold Demand Trends quarterly report section tables",
-      "gold_price": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1451606400&period2=1798248464&interval=1wk&events=history&includeAdjustedClose=true"
+      "gold_price": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1451606400&period2=1798334492&interval=1wk&events=history&includeAdjustedClose=true"
     },
     "rules": {
       "publication_lag": "features from q may predict q+1 only after verified original release date",
