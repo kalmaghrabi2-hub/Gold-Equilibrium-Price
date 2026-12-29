@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-28T01:22:11.642697+00:00",
+  "generated_at_utc": "2026-12-29T03:47:08.908199+00:00",
   "model": "gold-cyclical-multifactor-ridge-research-v2",
   "status": "RESEARCH_ONLY",
   "promotion_eligible": false,
   "promotion_blocker": "Historical FRED CSV is current-vintage and the strict statistical gate must pass. ALFRED point-in-time vintages or a sufficiently long committed forward archive are required before publication promotion.",
   "data_sources": {
-    "target": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1262304000&period2=1798420898&interval=1wk&events=history&includeAdjustedClose=true",
-    "SI=F": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1262304000&period2=1798420898&interval=1wk&events=history&includeAdjustedClose=true",
-    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1262304000&period2=1798420899&interval=1wk&events=history&includeAdjustedClose=true",
-    "CL=F": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1262304000&period2=1798420899&interval=1wk&events=history&includeAdjustedClose=true",
-    "DX-Y.NYB": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1262304000&period2=1798420899&interval=1wk&events=history&includeAdjustedClose=true",
-    "^TNX": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1262304000&period2=1798420899&interval=1wk&events=history&includeAdjustedClose=true",
-    "^VIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1262304000&period2=1798420899&interval=1wk&events=history&includeAdjustedClose=true",
+    "target": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1262304000&period2=1798515991&interval=1wk&events=history&includeAdjustedClose=true",
+    "SI=F": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1262304000&period2=1798515991&interval=1wk&events=history&includeAdjustedClose=true",
+    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1262304000&period2=1798515991&interval=1wk&events=history&includeAdjustedClose=true",
+    "CL=F": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1262304000&period2=1798515992&interval=1wk&events=history&includeAdjustedClose=true",
+    "DX-Y.NYB": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1262304000&period2=1798515993&interval=1wk&events=history&includeAdjustedClose=true",
+    "^TNX": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1262304000&period2=1798515993&interval=1wk&events=history&includeAdjustedClose=true",
+    "^VIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1262304000&period2=1798515993&interval=1wk&events=history&includeAdjustedClose=true",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
     "DTWEXBGS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
     "VIXCLS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
@@ -20,76 +20,73 @@
   "selected": {
     "features": [
       "RET1",
-      "RET4",
-      "DFII10",
-      "DTWEXBGS",
-      "VIXCLS",
-      "T10YIE",
       "D_DFII10",
-      "D_DTWEXBGS"
+      "D_DTWEXBGS",
+      "D_VIXCLS",
+      "D_T10YIE"
     ],
-    "ridge_lambda": 200.0,
-    "model_weight": 0.05,
+    "ridge_lambda": 0.5,
+    "model_weight": 0.0,
     "validation_metrics": {
-      "mse": 1461.6585411807241,
-      "naive_mse": 1461.7166413477598,
-      "mape_pct": 1.5403878309358667,
-      "naive_mape_pct": 1.539435601163695,
-      "mse_skill_pct": 0.0039747900100639555,
-      "relative_mape_improvement_pct": -0.06185577178103359,
-      "direction_accuracy_pct": 47.43589743589744
+      "mse": 1468.1086548193334,
+      "naive_mse": 1468.1086548193334,
+      "mape_pct": 1.5476399427061405,
+      "naive_mape_pct": 1.5476399427061405,
+      "mse_skill_pct": 0.0,
+      "relative_mape_improvement_pct": 0.0,
+      "direction_accuracy_pct": 43.58974358974359
     }
   },
   "final_oos": {
-    "start": "2022-01-07",
-    "end": "2026-12-28",
+    "start": "2022-01-14",
+    "end": "2026-12-29",
     "n": 260,
-    "mse": 9055.065191033162,
-    "naive_mse": 9055.812278989644,
-    "mape_pct": 2.003415232472601,
-    "naive_mape_pct": 2.005067743198754,
-    "mse_skill_pct": 0.008249817172290008,
-    "relative_mape_improvement_pct": 0.08241670296468906,
-    "direction_accuracy_pct": 56.15384615384615,
-    "fit_score_100_minus_mape_pct": 97.9965847675274,
-    "naive_fit_score_100_minus_mape_pct": 97.99493225680125,
-    "dm_stat": 0.05838206619395658,
-    "dm_one_sided_p_value": 0.47672214975407634,
-    "positive_52w_windows": 3,
+    "mse": 9059.519444629723,
+    "naive_mse": 9059.519444629723,
+    "mape_pct": 2.0035457580137175,
+    "naive_mape_pct": 2.0035457580137175,
+    "mse_skill_pct": 0.0,
+    "relative_mape_improvement_pct": 0.0,
+    "direction_accuracy_pct": 42.30769230769231,
+    "fit_score_100_minus_mape_pct": 97.99645424198629,
+    "naive_fit_score_100_minus_mape_pct": 97.99645424198629,
+    "dm_stat": 0.0,
+    "dm_one_sided_p_value": 1.0,
+    "positive_52w_windows": 0,
     "windows": [
       {
         "window": 1,
-        "mse_skill_pct": -0.14775111427944854,
+        "mse_skill_pct": 0.0,
         "positive": false
       },
       {
         "window": 2,
-        "mse_skill_pct": 0.12668731388926213,
-        "positive": true
+        "mse_skill_pct": 0.0,
+        "positive": false
       },
       {
         "window": 3,
-        "mse_skill_pct": 0.2835519654598384,
-        "positive": true
+        "mse_skill_pct": 0.0,
+        "positive": false
       },
       {
         "window": 4,
-        "mse_skill_pct": 0.44972419638400485,
-        "positive": true
+        "mse_skill_pct": 0.0,
+        "positive": false
       },
       {
         "window": 5,
-        "mse_skill_pct": -0.15106309505952265,
+        "mse_skill_pct": 0.0,
         "positive": false
       }
     ],
     "checks": {
-      "nonzero_model_weight": true,
+      "nonzero_model_weight": false,
       "min_mse_skill": false,
       "min_relative_mape_improvement": false,
       "dm_significance": false,
       "regime_stability": false,
-      "directional_information": true
+      "directional_information": false
     },
     "statistical_gate": "FAIL"
   },
